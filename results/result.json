@@ -1,0 +1,16 @@
+{
+ "name": "repr_cpc",
+ "group": "REPR",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, probe above random-init",
+ "metric": "probe top1",
+ "value": 0.5738,
+ "chance": 0.5037,
+ "first10_loss": 6.50203,
+ "last10_loss": 3.81502,
+ "gpu_h": 0.018,
+ "gpu": "0",
+ "date": "2026-12-14 09:56",
+ "notes": "steps 6000; chance = probe on the random-init network"
+}
