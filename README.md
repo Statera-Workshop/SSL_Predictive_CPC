@@ -11,6 +11,7 @@ Part of the *Physical AI* model library of **Statera-Workshop** (PAI-SG Phase 1)
 | Metric | probe top1 = **0.5738** (reference: chance / trivial baseline = 0.5037) |
 | Training loss, first 10 % → last 10 % | 6.50203 → 3.81502 |
 | Compute | 0.018 GPU-h on one RTX 4090, seed 777 |
+| Seed repeats (778-781) | 4/4 pass |
 
 ![training loss](results/curve.png)
 
